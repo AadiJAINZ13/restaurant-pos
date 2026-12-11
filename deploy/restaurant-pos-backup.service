@@ -1,0 +1,20 @@
+[Unit]
+Description=Create and verify a restaurant POS backup
+After=network-online.target restaurant-pos.service
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=restaurant-pos
+Group=restaurant-pos
+WorkingDirectory=/opt/restaurant-pos/current/app
+EnvironmentFile=/etc/restaurant-pos/restaurant-pos.env
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/opt/restaurant-pos/venv/bin/python backup_tool.py worker
+TimeoutStartSec=150
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=strict
+ReadWritePaths=/var/lib/restaurant-pos /var/lib/restaurant-pos-ops

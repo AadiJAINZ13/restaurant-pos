@@ -1,0 +1,7 @@
+uvicorn==0.52.1
+click==8.4.2
+h11==0.16.0
+cryptography==50.0.0
+cffi==2.1.1
+pycparser==3.0
+qrcode==8.2

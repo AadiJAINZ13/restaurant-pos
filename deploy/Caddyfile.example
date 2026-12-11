@@ -1,0 +1,8 @@
+pos.yourdomain.example {
+    header {
+        X-Content-Type-Options nosniff
+        X-Frame-Options DENY
+        Referrer-Policy same-origin
+    }
+    reverse_proxy 127.0.0.1:8030
+}

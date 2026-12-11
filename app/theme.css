@@ -1,0 +1,119 @@
+/* Theme switch is mounted in the toolbar, or floats on sign-in/PIN setup pages. */
+.theme-control{display:inline-flex;flex-shrink:0}.theme-control.theme-floating{position:fixed;top:max(18px,env(safe-area-inset-top));right:max(20px,env(safe-area-inset-right));z-index:35}.theme-switch{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:9px 12px;border:1px solid #d4dfd0;border-radius:11px;background:#fffef9;color:#375442;font:600 11px Inter,'Segoe UI',Arial,sans-serif;box-shadow:0 3px 12px #15291b0a;cursor:pointer;white-space:nowrap}.theme-switch svg{flex-shrink:0}.theme-switch:focus-visible{outline:3px solid #d68c52;outline-offset:3px}.theme-switch:hover{background:#edf4e9}.theme-floating .theme-switch{box-shadow:0 5px 24px #10291924}.account{flex-wrap:wrap}.login-form-area{position:relative}
+@media(max-width:520px){.theme-switch{min-width:42px;min-height:42px;padding:10px}.theme-switch-label{display:none}.theme-control.theme-floating{top:14px;right:14px}.theme-floating .theme-switch-label{display:inline}.theme-floating .theme-switch{padding:10px 12px}}
+@media screen {
+html[data-theme="dark"]{color-scheme:dark;--orange:#ee9668;--green:#77cda5;--muted:#a6baab;--line:#34483b;--theme-page:#101a15;--theme-panel:#19261e;--theme-raised:#23352a;--theme-text:#edf4ec;--theme-soft:#b6c9bb;background:var(--theme-page);color:var(--theme-text)}
+html[data-theme="dark"] body{background:var(--theme-page);color:var(--theme-text)}
+html[data-theme="dark"] ::selection{background:#51775d;color:#fff}
+html[data-theme="dark"] :is(h1,h2,h3,.logo,.stat strong,.table-card b,.sales-kpi strong,.bulk-card-top h2,.bulk-detail-money strong,.service-card-head h2,.bill-payable strong,.tax-rate-hero){color:#edf4ec}
+html[data-theme="dark"] :is(.sidebar,.topbar){background:#14221a;border-color:var(--line)}
+html[data-theme="dark"] :is(.panel,.stat,.food,.ticket,.dialog,.sales-filter-shell,.sales-insight,.sales-kpi,.sales-panel,.control-record,.recipe-process>span,.preview-ticket){background:var(--theme-panel);border-color:var(--line);color:var(--theme-text)}
+html[data-theme="dark"] :is(.panelhead,.panelbody,.billline,.cartline,.ticketline,td,th,.sales-panel-head,.sales-rank-row,.sales-mover,.bulk-payment-entry,.service-food-line,.invoice-item){border-color:var(--line)}
+html[data-theme="dark"] :is(.sub,.empty,.logo small,.plain,.nav,.nav-section-title,.navlabel,.sidebottom,.sidebottom strong,.crumb,.account-name,.login-form label,.login-foot,.dialog label,.stat label,.bulk-timing span,.bulk-money span,.bulk-detail-money span,.control-record p,.control-record small,.service-food-line small,.recipe-edit-line small,.sales-date-field label,.sales-applied,.sales-insight small,.sales-kpi label,.sales-kpi small,.sales-panel-head p,.sales-rank-row small,.sales-bar-row>span,.sales-mover span,.sales-detail-card span,.sales-empty,.sales-footnote-v2,.floor-legend span,.tax-layout form>label,.customer-summary){color:var(--theme-soft)}
+html[data-theme="dark"] :is(.eyebrow,.bulk-id){color:#d0b48f}
+html[data-theme="dark"] :is(.crumb b,.menu-name small,.runtime-version){color:#b8d0b9}
+html[data-theme="dark"] .nav.active{background:#493326;color:#ffcea4}
+html[data-theme="dark"] .nav:hover:not(.active){background:#203229}
+html[data-theme="dark"] :is(.avatar,.stat .stat-icon,.sales-rank-no,.recipe-process b,.bulk-items-summary b){background:#2a4030;color:#c0ddc3}
+html[data-theme="dark"] :is(.btn,.chip,.qty button,.sales-period,.sales-quick button,.theme-switch){background:#273c2f;border-color:#415a48;color:#e1eee0}
+html[data-theme="dark"] :is(.btn.primary,.sales-quick button.active){background:#ed9968;border-color:#ed9968;color:#271a10}
+html[data-theme="dark"] :is(.btn.green,.chip.active){background:#79cea6;border-color:#79cea6;color:#122d20}
+html[data-theme="dark"] .btn:hover:not(:disabled),html[data-theme="dark"] .theme-switch:hover{filter:brightness(1.1)}
+html[data-theme="dark"] :is(.input,.login-page .input,textarea,select){background:#13231a;border-color:#48604e;color:#f0f6ed}
+html[data-theme="dark"] .input::placeholder{color:#9eb5a4;opacity:1}
+html[data-theme="dark"] :is(input,select,textarea):focus-visible{outline:2px solid #d6a06c;outline-offset:2px}
+html[data-theme="dark"] .input:focus{border-color:#d6a06c;box-shadow:0 0 0 3px #d6a06c20}
+html[data-theme="dark"] .input:disabled,html[data-theme="dark"] .input[readonly]{background:#203026;color:#b6c9bb}
+html[data-theme="dark"] option{background:#19281f;color:#edf4ec}
+html[data-theme="dark"] input[type="checkbox"]{accent-color:#8bd7ad}
+html[data-theme="dark"] th{background:#22332a;color:#bbcebc}
+html[data-theme="dark"] :is(.sales-table button,.sales-applied b,.sales-insight b,.sales-rank-row b,.sales-rank-row>strong,.sales-bar-row>strong,.sales-detail-card b,.sales-definitions summary,.sales-best strong,.bulk-timing b,.bulk-deadline strong,.bulk-deadline>span,.bulk-items-summary .between,.service-food-line,.inventory-quantity,.dish-rank b,.dish-rank strong,.sales-day strong){color:#d1e6cf}
+html[data-theme="dark"] :is(.badge,.recipe-food-tag){background:#284735;color:#b7e5bb}
+html[data-theme="dark"] :is(.badge.orange,.recipe-food-tag.manual){background:#4c3826;color:#f3cd99}
+html[data-theme="dark"] .badge.blue{background:#263f58;color:#b5d5fb}
+html[data-theme="dark"] .badge.gray{background:#344137;color:#c8d6c9}
+html[data-theme="dark"] :is(.badge.inventory-out,.inventory-zero){background:#492d23;color:#ffc09c!important}
+html[data-theme="dark"] .inventory-in{color:#a1dea5}
+html[data-theme="dark"] :is(.hint,.demo-banner,.runtime-warning,.pending-operation,.control-alerts,.control-alert,.bulk-deadline.late,.sales-insight.warn){background:#3a2e20;border-color:#765637;color:#ffda9e}
+html[data-theme="dark"] :is(.pending-operation b,.pending-operation p,.pending-operation small,.control-alert b,.control-alert p,.control-alert small,.bulk-deadline.late strong,.bulk-deadline.late>span,.bulk-deadline small){color:#edc79b}
+html[data-theme="dark"] .error{color:#ffb0a3}
+html[data-theme="dark"] .dialog-backdrop{background:#040b08b8}
+html[data-theme="dark"] .dialog{box-shadow:0 25px 90px #0008}
+html[data-theme="dark"] .toast{background:#b7e4bf;color:#173521;box-shadow:0 10px 35px #0005}
+html[data-theme="dark"] :is(.column,.bill-breakdown,.bulk-detail-money,.sales-definitions,.month-focus,.sales-bar,.rank-track,.method-track,.sales-day,.sales-day small,.sales-detail-card){background:#22362a;border-color:#385140;color:#c6ddca}
+html[data-theme="dark"] .bulk-card-top{background:linear-gradient(120deg,#2c3627,#23392b);border-color:var(--line)}
+html[data-theme="dark"] .bulk-deadline{background:#263c2b;border-color:#80ad7e}
+html[data-theme="dark"] :is(.bulk-paid,.sales-best p){color:#a0daa5}
+html[data-theme="dark"] :is(.service-ready-pill,.inventory-manual-note,.recipe-portion-note,.order-timer,.recipe-stats .stat:nth-child(2),.sales-kpi.primary,.sales-stats .stat:first-child,.sales-insight.good){background:#233e2c;border-color:#41604b;color:#bce2b9}
+html[data-theme="dark"] .service-ready-pill b{background:#38573f;color:#d9f1d6}
+html[data-theme="dark"] .service-ready-pill.has-ready{background:#2d5539;border-color:#73a579;color:#d6f4cb}
+html[data-theme="dark"] .service-ready-pill.has-ready b{background:#9ed6a6;color:#18351f}
+html[data-theme="dark"] .service-card-head{background:#203026;border-color:var(--line)}
+html[data-theme="dark"] .service-card.is-ready{border-color:#65875c}
+html[data-theme="dark"] .service-card.is-ready .service-card-head{background:linear-gradient(120deg,#25472f,#263a25)}
+html[data-theme="dark"] .service-food-line.dish-ready{background:#25452d;border-color:#4c7151}
+html[data-theme="dark"] .service-link{color:#b2d9ae}
+html[data-theme="dark"] .service-link.is-offline{color:#efc39b}
+html[data-theme="dark"] .inventory-stats .stat:nth-child(2){background:#392f20;border-color:#685333}
+html[data-theme="dark"] .inventory-stats .stat:nth-child(3){background:#3b2922;border-color:#76503c}
+html[data-theme="dark"] :is(.recipe-kitchen-label){color:#acd39c!important}
+html[data-theme="dark"] :is(.recipe-kitchen-manual){color:#e0bc8d!important}
+html[data-theme="dark"] :is(.order-timer strong,.order-timer>span){color:#c3e7c6}
+html[data-theme="dark"] .order-timer small{color:#a2c7a9}
+html[data-theme="dark"] .order-timer.timer-done{background:#30382b;border-color:#535d44}
+html[data-theme="dark"] .table-card{--floor:#a5dcb5;--floor-bg:#203a2a;border-color:#466b50;background:var(--floor-bg);box-shadow:0 3px 10px #0002}
+html[data-theme="dark"] .table-card.floor-new{--floor:#f0c685;--floor-bg:#3b3020;border-color:#78603e}
+html[data-theme="dark"] .table-card.floor-preparing{--floor:#adcef8;--floor-bg:#22374b;border-color:#4b6885}
+html[data-theme="dark"] .table-card.floor-ready{--floor:#d4b8f2;--floor-bg:#372943;border-color:#76588a}
+html[data-theme="dark"] .table-card.floor-dining{--floor:#b2d7cc;--floor-bg:#233b35;border-color:#4b7167}
+html[data-theme="dark"] .table-card.is-selected{border-color:var(--floor);box-shadow:0 8px 28px #0006}
+html[data-theme="dark"] .food-visual,html[data-theme="dark"] .full-food-photo{background-color:#343326}
+html[data-theme="dark"] .dish-fallback{color:#bdc9b6}
+html[data-theme="dark"] .add{background:#4b3424;color:#ffcca6}
+html[data-theme="dark"] :is(.login-page,.login-page .login-form-area){background:#142119}
+html[data-theme="dark"] .login-form h2{color:#f2f5eb}
+html[data-theme="dark"] .login-photo-story :is(.logo,.logo small){color:#fff7e6!important}
+html[data-theme="dark"] .login-photo-story .eyebrow{color:#e8c995}
+html[data-theme="dark"] .login-photo-story .story-foot{color:#e1d3b8!important}
+html[data-theme="dark"] .theme-switch:focus-visible{outline-color:#f3bc88}
+html[data-theme="dark"] .sidebottom,html[data-theme="dark"] .nav-section-title{border-color:var(--line)}
+/* The finance chart and food/property photos keep their deliberately dark / natural palettes. */
+html[data-theme="dark"] :is(.market-panel,.sales-command-chart) h2{color:#effaf3}
+html[data-theme="dark"] .sales-command-chart .sales-panel-head p{color:#a2c4b1}
+}
+@media print{html{color-scheme:light!important}body{background:#fff!important;color:#000!important}.theme-control{display:none!important}#receipt{background:#fff!important;color:#000!important}}
+/* hotel-charcoal-start */
+@media screen {
+html[data-theme="dark"]{--theme-page:#0c1220;--theme-panel:#151e2d;--theme-raised:#202c3e;--theme-text:#edf1f8;--theme-soft:#bac5d5;--muted:#a6b4c7;--line:#344258;--orange:#f1a16d;background:#0c1220;color:#edf1f8}
+html[data-theme="dark"] :is(body,.workspace,.content){background:#0c1220;color:#edf1f8}
+html[data-theme="dark"] :is(.sidebar,.topbar){background:#101826;border-color:#2c394d}
+html[data-theme="dark"] :is(.panel,.stat,.food,.ticket,.dialog,.sales-panel,.sales-kpi,.sales-insight,.sales-filter-shell,.control-record,.preview-ticket){background:#151e2d;border-color:#344258;color:#edf1f8}
+html[data-theme="dark"] :is(.sales-kpi.primary,.sales-stats .stat:first-child,.sales-insight.good){background:#1a2a40;border-color:#425a79}
+html[data-theme="dark"] :is(.column,.sales-definitions,.sales-detail-card,.bill-breakdown,.month-focus,.bulk-detail-money){background:#1c283a;border-color:#344258;color:#dce4ef}
+html[data-theme="dark"] :is(.login-page,.login-page .login-form-area){background:#101826}
+html[data-theme="dark"] :is(.input,.login-page .input,textarea,select){background:#101a29;border-color:#42536c;color:#edf1f8}
+html[data-theme="dark"] :is(.input[readonly],.input:disabled,option){background:#202c3e;color:#c4cede}
+html[data-theme="dark"] .input::placeholder{color:#a0afc3}
+html[data-theme="dark"] :is(.btn,.chip,.sales-quick button,.theme-switch,.qty button,.sales-period){background:#233147;border-color:#3b4d66;color:#e9eef7}
+html[data-theme="dark"] :is(.btn.primary,.sales-quick button.active){background:#f1a16d;border-color:#f1a16d;color:#23170f}
+html[data-theme="dark"] .nav.active{background:#382b24;color:#ffc89f}
+html[data-theme="dark"] .nav:hover:not(.active){background:#202c3e}
+html[data-theme="dark"] :is(.avatar,.stat .stat-icon,.sales-rank-no){background:#28384e;color:#c5d4e8}
+html[data-theme="dark"] th{background:#202c3e;color:#bccadd}
+html[data-theme="dark"] :is(h1,h2,h3,.sales-kpi strong,.stat strong,.sales-insight b,.sales-rank-row b,.sales-rank-row>strong,.sales-detail-card b,.sales-bar-row>strong,.sales-mover b,.sales-applied b,.sales-definitions summary){color:#edf1f8}
+html[data-theme="dark"] :is(.sales-date-field label,.sales-insight small,.sales-kpi label,.sales-kpi small,.sales-panel-head p,.sales-rank-row small,.sales-mover span,.sales-detail-card span,.sales-empty,.sales-footnote-v2,.sales-applied,.sales-definitions ul){color:#bac5d5}
+html[data-theme="dark"] :is(.sales-bar,.rank-track,.method-track){background:#29364b}
+html[data-theme="dark"] .sales-command-chart,html[data-theme="dark"] .market-panel{background:linear-gradient(135deg,#101e32,#172b44);border-color:#3b506e;color:#edf1f8}
+html[data-theme="dark"] :is(.sales-command-chart,.market-panel) h2{color:#edf1f8}
+html[data-theme="dark"] .sales-command-chart .sales-panel-head p{color:#b8c9df}
+html[data-theme="dark"] .sales-chart-readout strong{color:#f4f7fc}
+html[data-theme="dark"] :is(.sales-chart-readout span,.sales-chart-legend,.sales-live-foot){color:#bdcde0}
+html[data-theme="dark"] .sales-metric-select{background:#223a57;border-color:#4a6687;color:#edf1f8}
+html[data-theme="dark"] .ready-global-banner{background:#1c2c41;border-color:#405673;color:#e1eaf5}
+html[data-theme="dark"] .ready-global-banner b{color:#ffd19f}
+html[data-theme="dark"] .welcome{background:linear-gradient(120deg,#1b2d47,#273b57)}
+html[data-theme="dark"] .welcome p{color:#c2d1e5}
+html[data-theme="dark"] :is(.runtime-version,.crumb b){color:#b8cbe3}
+html[data-theme="dark"] .theme-switch:focus-visible{outline-color:#ffc18c}
+}
+/* hotel-charcoal-end */

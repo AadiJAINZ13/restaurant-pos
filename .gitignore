@@ -1,0 +1,35 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+!*.env.example
+**/hotel-settings.json
+**/restaurant-pos.env
+*.hotelkey
+*.pem
+*.key
+*.p12
+*.pfx
+# Customer data, encrypted backups and runtime files
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.hbackup
+*.happbackup
+backups/
+audit-reports/
+spool/
+*.log
+# Local dependencies and generated output
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+node_modules/
+.pytest_cache/
+playwright-report/
+test-results/
+*.zip
+.DS_Store
+Thumbs.db
